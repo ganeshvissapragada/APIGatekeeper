@@ -1,0 +1,16 @@
+Node.js dependencies
+# This is the most important folder to ignore for any Node.js project.
+services/protected-api/node_modules/
+# Node.js logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+# Go compiled binaries
+# If you ever compile the Go service locally, this will ignore the output.
+services/rate-limiter-svc/rate-limiter-server
+# General OS and IDE files.
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
